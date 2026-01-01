@@ -1,0 +1,8 @@
+Movie_ID,Movie_Name,Genre,Show_ID,show_Time,Tickets_Sold,Ticket_Price,City,Revenue
+1,Animal,Action,101,Morning,105,300,Delhi,31500
+1,Animal,Action,102,Evening,120,300,Mumbai,36000
+2,Jawan,Action,103,Morning,200,350,Delhi,70000
+3,Pathan,Action,104,Night,180,320,Pune,57600
+3,Pathan,Action,105,Evening,90,320,Mumbai,28800
+4,Tiger 3,Action,106,Evening,140,330,Delhi,46200
+5,Dunki,Action,107,Morning,160,280,Bhopal,44800
